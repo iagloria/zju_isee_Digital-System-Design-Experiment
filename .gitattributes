@@ -1,0 +1,42 @@
+# 统一换行符处理，避免 Windows 下 CRLF 转换破坏 Vivado / 存储初始化文件
+
+# 默认：文本文件在仓库中统一使用 LF
+* text=auto eol=lf
+
+# --- 必须保持原样的二进制文件 ---
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.bmp  binary
+*.gif  binary
+*.pdf  binary
+*.zip  binary
+*.7z   binary
+*.rar  binary
+*.bit  binary
+*.dcp  binary
+*.coe  -text
+*.mif  -text
+*.mem  -text
+*.rgb24 -text
+*.xci  -text
+*.xcix -text
+*.edf  -text
+*.edn  -text
+
+# --- 明确为文本的文件 ---
+*.v     text eol=lf
+*.vh    text eol=lf
+*.sv    text eol=lf
+*.svh   text eol=lf
+*.vhd   text eol=lf
+*.vhdl  text eol=lf
+*.xdc   text eol=lf
+*.tcl   text eol=lf
+*.do    text eol=lf
+*.c     text eol=lf
+*.h     text eol=lf
+*.md    text eol=lf
+*.tex   text eol=lf
+*.gitignore text
+*.gitattributes text
